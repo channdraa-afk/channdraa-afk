@@ -37,8 +37,7 @@
   <a href="https://github.com/channdraa-afk/Anideck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-anideck-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-anideck-light.svg" /><img src="assets/card-anideck-dark.svg" width="49%" alt="Anideck Card" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/channdraa-afk/Loseless"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-loseless-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-loseless-light.svg" /><img src="assets/card-loseless-dark.svg" width="49%" alt="Loseless Card" /></picture></a>&nbsp;
-  <a href="https://github.com/channdraa-afk/Study-It-Yourself"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-studyityourself-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-studyityourself-light.svg" /><img src="assets/card-studyityourself-dark.svg" width="49%" alt="Study It Yourself Card" /></picture></a>
+  <a href="https://github.com/channdraa-afk/Loseless"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-loseless-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-loseless-light.svg" /><img src="assets/card-loseless-dark.svg" width="49%" alt="Loseless Card" /></picture></a>
 </p>
 
 <br />
